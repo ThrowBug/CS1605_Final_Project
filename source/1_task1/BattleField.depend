@@ -1,0 +1,136 @@
+# depslib dependency file v1.0
+1747790658 source:c:\users\cjq\desktop\final_project\final\battlefield\actions.cpp
+	"actions.h"
+	"unit.h"
+	<cmath>
+	<cassert>
+	<vector>
+
+1747790658 c:\users\cjq\desktop\final_project\final\battlefield\actions.h
+	<vector>
+	"field.h"
+
+1747825674 c:\users\cjq\desktop\final_project\final\battlefield\field.h
+	"Grid.h"
+	"terrain.h"
+	"unit.h"
+
+1747825674 c:\users\cjq\desktop\final_project\final\battlefield\grid.h
+	<vector>
+	<cassert>
+	<iostream>
+
+1748440213 c:\users\cjq\desktop\final_project\final\battlefield\terrain.h
+	<string>
+
+1747817476 c:\users\cjq\desktop\final_project\final\battlefield\unit.h
+	<string>
+
+1747790658 source:c:\users\cjq\desktop\final_project\final\battlefield\algorithms.cpp
+	"algorithms.h"
+	<vector>
+	"Grid.h"
+	<cassert>
+
+1747790658 c:\users\cjq\desktop\final_project\final\battlefield\algorithms.h
+	"Grid.h"
+	"field.h"
+
+1747790658 source:c:\users\cjq\desktop\final_project\final\battlefield\main.cpp
+	<iostream>
+	"field.h"
+	"engine.h"
+
+1747790658 c:\users\cjq\desktop\final_project\final\battlefield\engine.h
+	<iostream>
+	"field.h"
+
+1748440242 source:c:\users\cjq\desktop\final_project\final\battlefield\terrain.cpp
+	<cassert>
+	"terrain.h"
+
+1748441511 source:c:\users\cjq\desktop\final_project\final\battlefield\unit.cpp
+	<string>
+	<cassert>
+	"unit.h"
+
+1748436330 source:c:\users\cjq\desktop\final_project\final\battlefield\field.cpp
+	<cassert>
+	"field.h"
+
+1748440276 source:c:\users\cjq\desktop\final_project\final\battlefield\engine.cpp
+	<iomanip>
+	"engine.h"
+	"terrain.h"
+	"unit.h"
+	"actions.h"
+	"algorithms.h"
+
+1747790658 source:c:\users\cjq\desktop\final_project\final\source\1_task1\actions.cpp
+	"actions.h"
+	"unit.h"
+	<cmath>
+	<cassert>
+	<vector>
+
+1747790658 c:\users\cjq\desktop\final_project\final\source\1_task1\actions.h
+	<vector>
+	"field.h"
+
+1747825674 c:\users\cjq\desktop\final_project\final\source\1_task1\field.h
+	"Grid.h"
+	"terrain.h"
+	"unit.h"
+
+1747825674 c:\users\cjq\desktop\final_project\final\source\1_task1\grid.h
+	<vector>
+	<cassert>
+	<iostream>
+
+1748440213 c:\users\cjq\desktop\final_project\final\source\1_task1\terrain.h
+	<string>
+
+1747817476 c:\users\cjq\desktop\final_project\final\source\1_task1\unit.h
+	<string>
+
+1747790658 source:c:\users\cjq\desktop\final_project\final\source\1_task1\algorithms.cpp
+	"algorithms.h"
+	<vector>
+	"Grid.h"
+	<cassert>
+
+1747790658 c:\users\cjq\desktop\final_project\final\source\1_task1\algorithms.h
+	"Grid.h"
+	"field.h"
+
+1748694341 source:c:\users\cjq\desktop\final_project\final\source\1_task1\field.cpp
+	<cassert>
+	"field.h"
+
+1748694770 source:c:\users\cjq\desktop\final_project\final\source\1_task1\main.cpp
+	<iostream>
+	"field.h"
+	"engine.h"
+	<fstream>
+
+1747790658 c:\users\cjq\desktop\final_project\final\source\1_task1\engine.h
+	<iostream>
+	"field.h"
+
+1748440242 source:c:\users\cjq\desktop\final_project\final\source\1_task1\terrain.cpp
+	<cassert>
+	"terrain.h"
+
+1748441511 source:c:\users\cjq\desktop\final_project\final\source\1_task1\unit.cpp
+	<string>
+	<cassert>
+	"unit.h"
+
+1748694026 source:c:\users\cjq\desktop\final_project\final\source\1_task1\engine.cpp
+	<iomanip>
+	"engine.h"
+	"terrain.h"
+	"unit.h"
+	"actions.h"
+	"algorithms.h"
+

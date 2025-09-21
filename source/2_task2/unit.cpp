@@ -1,0 +1,84 @@
+#include <string>
+#include <cassert>
+#include "unit.h"
+
+using namespace std;
+
+// Constructor
+Unit::Unit(UnitType t, bool sd, int row, int col)
+    : type(t), side(sd), urow(row), ucol(col){
+        if (t == SOLDIER)    {HP = 2; ATK = 1;}
+        else if (t == TANK)    {HP = 3; ATK = 1;}
+        else if (t == BEE)    {HP = 2; ATK = 3;}
+    }
+
+// Get the symbol of the unit
+string Unit::getSymbol() const
+{
+    switch (type){
+        case SOLDIER:
+            return "S";
+            break;
+        case TANK:
+            return "T";
+            break;
+        case BEE:
+            return "b";
+            break;
+    }
+    return "";
+}
+
+// Get the coordinate of the current unit
+int Unit::getRow() const
+{
+    return urow;
+}
+
+int Unit::getCol() const
+{
+    return ucol;
+}
+
+// Set the coordinates
+void Unit::setCoord(int row, int col)
+{
+    urow = row;
+    ucol = col;
+}
+
+// unit performs move action
+void Unit::move(int row, int col) {
+    // setCoord(row, col);
+
+}
+
+bool Unit::getSide() const
+{
+    return side;
+}
+
+// Get movement point
+int Unit::getMovPoints() const
+{
+    switch (type){
+        case SOLDIER:
+            return 3;
+        case TANK:
+            return 2;
+    }
+}
+
+//Get HP
+int Unit::getHP() const{
+    return HP;
+}
+
+void Unit::subHP(int num){
+    HP -= num;
+}
+
+int Unit::getATK() const{
+    return ATK;
+}
+
